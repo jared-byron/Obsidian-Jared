@@ -1,0 +1,5 @@
+# This directory is a Syncthing folder marker.
+# Do not delete.
+
+folderID: v6sqc-wkwmf
+created: 2026-04-26T08:52:43-06:00

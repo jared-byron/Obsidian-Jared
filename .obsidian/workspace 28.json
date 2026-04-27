@@ -1,0 +1,217 @@
+{
+  "main": {
+    "id": "e73d7acf7b7d84c6",
+    "type": "split",
+    "children": [
+      {
+        "id": "fe095556ed0ef012",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d6ba8ccf228dcdd2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "wiki/academia/semestre_01/estructuras_discretas/MOC_Estructuras_Discretas.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "MOC_Estructuras_Discretas"
+            }
+          },
+          {
+            "id": "5dac8eb802eb33fe",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CLAUDE.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "CLAUDE"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1bac162f5fb35177",
+    "type": "split",
+    "children": [
+      {
+        "id": "ae4463efcac4af31",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "abb6f61c1502f7f6",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "67923ca05d92fd20",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "812de68a25e1d34e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "4fd7c9ade0d37664",
+    "type": "split",
+    "children": [
+      {
+        "id": "ee3957416b414e5e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cf993e1f6340979e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "CLAUDE.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de CLAUDE"
+            }
+          },
+          {
+            "id": "c842917a767a59f8",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "CLAUDE.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de CLAUDE"
+            }
+          },
+          {
+            "id": "9d2d511b28fffb0f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "c716d3630b28f47f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "7d6bf2a75c6eb23f",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "CLAUDE.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de CLAUDE"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "5dac8eb802eb33fe",
+  "lastOpenFiles": [
+    "MOC_OpenClaw.md",
+    "CLAUDE.md",
+    "prompts maestros(1).md",
+    "wiki/academia/semestre_01/estructuras_discretas/MOC_Estructuras_Discretas.md",
+    "prompts maestros.md",
+    "prompts maestros 2.md",
+    "Estacion de trabajo windows.md",
+    "wiki/academia/semestre_01/algebra_superior_1/MOC_Algebra_Superior.md",
+    "wiki/academia/semestre_01/estructuras_discretas/unid_ii_logica_matematica",
+    "wiki/academia/semestre_01/estructuras_discretas/unid_iv_relaciones",
+    "wiki/academia/semestre_01/estructuras_discretas/unid_i_introduccion",
+    "wiki/academia/semestre_01/estructuras_discretas/unid_iii_induccion_y_recursion",
+    "wiki/academia/semestre_01/estructuras_discretas"
+  ]
+}

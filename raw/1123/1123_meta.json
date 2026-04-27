@@ -1,0 +1,325 @@
+{
+  "table_of_contents": [
+    {
+      "title": "UNIVERSIDAD NACIONAL AUT\u00d3NOMA DE M\u00c9XICO",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          171.52734375,
+          90.10546875
+        ],
+        [
+          440.9849853515625,
+          90.10546875
+        ],
+        [
+          440.9849853515625,
+          103.25390625
+        ],
+        [
+          171.52734375,
+          103.25390625
+        ]
+      ]
+    },
+    {
+      "title": "Licenciatura en Ciencias de la Computaci\u00f3n\nFacultad de Ciencias",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          192.4453125,
+          109.0546875
+        ],
+        [
+          424.3359375,
+          109.0546875
+        ],
+        [
+          424.3359375,
+          139.35919189453125
+        ],
+        [
+          192.4453125,
+          139.35919189453125
+        ]
+      ]
+    },
+    {
+      "title": "Programa de la asignatura",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          243.544921875,
+          145.01953125
+        ],
+        [
+          372.0936279296875,
+          145.01953125
+        ],
+        [
+          372.0936279296875,
+          157.995361328125
+        ],
+        [
+          243.544921875,
+          157.995361328125
+        ]
+      ]
+    },
+    {
+      "title": "Estructuras Discretas",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          246.234375,
+          188.77996826171875
+        ],
+        [
+          370.546875,
+          188.77996826171875
+        ],
+        [
+          370.546875,
+          200.77996826171875
+        ],
+        [
+          246.234375,
+          200.77996826171875
+        ]
+      ]
+    },
+    {
+      "title": "Objetivo general:",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          80.68359375,
+          459.421875
+        ],
+        [
+          169.08287048339844,
+          459.421875
+        ],
+        [
+          169.08287048339844,
+          472.88922119140625
+        ],
+        [
+          80.68359375,
+          472.88922119140625
+        ]
+      ]
+    },
+    {
+      "title": "Bibliograf\u00eda b\u00e1sica:",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          80.982421875,
+          496.2891845703125
+        ],
+        [
+          180.25535583496094,
+          496.2891845703125
+        ],
+        [
+          180.25535583496094,
+          507.3291931152344
+        ],
+        [
+          80.982421875,
+          507.3291931152344
+        ]
+      ]
+    },
+    {
+      "title": "Bibliograf\u00eda complementaria:",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          81.580078125,
+          564.99609375
+        ],
+        [
+          229.2177734375,
+          564.99609375
+        ],
+        [
+          229.2177734375,
+          576.4492034912109
+        ],
+        [
+          81.580078125,
+          576.4492034912109
+        ]
+      ]
+    },
+    {
+      "title": "Perfil profesiogr\u00e1fico:",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          81.580078125,
+          346.11328125
+        ],
+        [
+          192.70848083496094,
+          346.11328125
+        ],
+        [
+          192.70848083496094,
+          357.3092041015625
+        ],
+        [
+          81.580078125,
+          357.3092041015625
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          135
+        ],
+        [
+          "TableCell",
+          62
+        ],
+        [
+          "Line",
+          38
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "Table",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          143
+        ],
+        [
+          "Line",
+          45
+        ],
+        [
+          "TableCell",
+          38
+        ],
+        [
+          "ListItem",
+          7
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          107
+        ],
+        [
+          "Line",
+          29
+        ],
+        [
+          "TableCell",
+          24
+        ],
+        [
+          "Form",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/1123"
+}

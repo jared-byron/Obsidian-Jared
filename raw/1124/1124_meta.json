@@ -1,0 +1,325 @@
+{
+  "table_of_contents": [
+    {
+      "title": "UNIVERSIDAD NACIONAL AUT\u00d3NOMA DE M\u00c9XICO",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          173.91796875,
+          90.10546875
+        ],
+        [
+          442.86328125,
+          90.10546875
+        ],
+        [
+          442.86328125,
+          102.0391845703125
+        ],
+        [
+          173.91796875,
+          102.0391845703125
+        ]
+      ]
+    },
+    {
+      "title": "Licenciatura en Ciencias de la Computaci\u00f3n",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          195.43359375,
+          121.59918212890625
+        ],
+        [
+          421.34765625,
+          121.59918212890625
+        ],
+        [
+          421.34765625,
+          135.73828125
+        ],
+        [
+          195.43359375,
+          135.73828125
+        ]
+      ]
+    },
+    {
+      "title": "Facultad de Ciencias",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          254.900390625,
+          152.3192138671875
+        ],
+        [
+          362.49371337890625,
+          152.3192138671875
+        ],
+        [
+          362.49371337890625,
+          163.35919189453125
+        ],
+        [
+          254.900390625,
+          163.35919189453125
+        ]
+      ]
+    },
+    {
+      "title": "Programa de la asignatura",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          240.2578125,
+          182.919189453125
+        ],
+        [
+          376.5269775390625,
+          182.919189453125
+        ],
+        [
+          376.5269775390625,
+          194.1328125
+        ],
+        [
+          240.2578125,
+          194.1328125
+        ]
+      ]
+    },
+    {
+      "title": "Denominaci\u00f3n de la asignatura: \nIngl\u00e9s I\nClave: Semestre: \n1\nEje tem\u00e1tico:\nIngl\u00e9s\nNo. Cr\u00e9ditos: \n4\nCar\u00e1cter: Obligatoria Horas Horas por \nsemana\nTotal de \nHoras \nTipo: Pr\u00e1ctica Teor\u00eda: Pr\u00e1ctica:\n0 4 4 64",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          77.6953125,
+          198.0
+        ],
+        [
+          534.6826782226562,
+          198.0
+        ],
+        [
+          534.6826782226562,
+          324.84375
+        ],
+        [
+          77.6953125,
+          324.84375
+        ]
+      ]
+    },
+    {
+      "title": "Objetivo general:",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          79.189453125,
+          412.4092102050781
+        ],
+        [
+          169.08287048339844,
+          412.4092102050781
+        ],
+        [
+          169.08287048339844,
+          423.44921875
+        ],
+        [
+          79.189453125,
+          423.44921875
+        ]
+      ]
+    },
+    {
+      "title": "Bibliograf\u00eda b\u00e1sica:",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          80.982421875,
+          208.11920166015625
+        ],
+        [
+          180.25535583496094,
+          208.11920166015625
+        ],
+        [
+          180.25535583496094,
+          219.1591796875
+        ],
+        [
+          80.982421875,
+          219.1591796875
+        ]
+      ]
+    },
+    {
+      "title": "Bibliograf\u00eda complementaria:",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          81.62399291992188,
+          369.3092041015625
+        ],
+        [
+          229.1912078857422,
+          369.3092041015625
+        ],
+        [
+          229.1912078857422,
+          380.3492126464844
+        ],
+        [
+          81.62399291992188,
+          380.3492126464844
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          152
+        ],
+        [
+          "Line",
+          41
+        ],
+        [
+          "TableCell",
+          34
+        ],
+        [
+          "SectionHeader",
+          6
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          164
+        ],
+        [
+          "TableCell",
+          83
+        ],
+        [
+          "Line",
+          44
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          167
+        ],
+        [
+          "Line",
+          46
+        ],
+        [
+          "TableCell",
+          30
+        ],
+        [
+          "ListItem",
+          8
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          2
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Form",
+          1
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/1124"
+}

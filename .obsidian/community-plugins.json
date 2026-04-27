@@ -1,0 +1,15 @@
+[
+  "llm-test-gen",
+  "ollama",
+  "obsidian-local-rest-api",
+  "mcp-tools",
+  "templater-obsidian",
+  "obsidian-excalidraw-plugin",
+  "execute-code",
+  "obsidian-hider",
+  "obsidian-latex-suite",
+  "obsidian-style-settings",
+  "copilot",
+  "obsidian-linter",
+  "obsidian-spaced-repetition"
+]

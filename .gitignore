@@ -1,6 +1,5 @@
-# Crea el archivo de ignorados
-echo ".obsidian/workspace.json" > .gitignore
-echo ".obsidian/cache/" >> .gitignore
-echo ".obsidian/plugins/**/data.json" >> .gitignore
-echo ".obsidian/graph.json" >> .gitignore
-echo "*.icloud" >> .gitignore
+.obsidian/workspace.json
+.obsidian/cache/
+.obsidian/plugins/**/data.json
+.obsidian/graph.json
+*.icloud
